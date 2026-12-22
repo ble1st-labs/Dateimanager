@@ -24,6 +24,7 @@
          ohne TLS erreichbar sein, und WebDAV-Ziele im eigenen Netz laufen oft ohne Zertifikat.
          Bewusst explizit statt implizit gesetzt. NOSONAR (xml:S5332). -->
     <application
+        android:enableOnBackInvokedCallback="true"
         android:name=".DateimanagerApp"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
